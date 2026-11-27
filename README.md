@@ -59,6 +59,25 @@ covering-code tables leave open found no cover:
 `polish.py` (exact best-row replacement via a Walsh–Hadamard convolution), `circ.c`
 (exhaustive over circulant and negacyclic matrices for L = 15, 18, 20, 21: none).
 
+Larger sizes, on a fixed random sample of 2^20 points only (`sa_samp.c`; three seeds each,
+2·10^6 moves; "cyl" = every row has one zero entry, in a movable column):
+
+| n | rows | ratio if it existed | uncovered fraction of the sample |
+|---|---|---|---|
+| 29 | cyl, r = 9 | 1.857 | 0.80–0.83% |
+| 30 | ±1, r = 10 | 1.826 | 0.31–0.33% |
+| 31 | cyl, r = 10 | 1.796 | 0.22–0.23% |
+| 31 | 28 ±1 columns + 3 zero columns, r = 9 | 1.796 | 0.55–0.59% |
+
+The sampled annealer is conservative: on the feasible n = 17 instance one run stopped at
+0.34%. `sa_cyl.c` is the exact version with one movable zero per row (n = 19, r = 5: about
+2.3% uncovered).
+
+`frac_rows.py`: rows with fractional weights never certify more than 0/1-weight rows. The
+largest family {N : w(N) < θ} with the required union bound has the Kleitman size, which
+all-±1 rows (even diameter) or one-zero rows (odd diameter) already attain; checked
+numerically for n = 13–16.
+
 ## Reproduce
 
 ```
