@@ -24,29 +24,52 @@ c⊕N (N ∈ F) and their antipodes. Put s = 6 − t0 ≈ 0.137.
 
 ## Lemma T2: a type II row has |F| ≤ 72 (≤ 72 antipodal classes)
 
-Write δ_j = 1 − w_j.
+Write δ_j = 1 − w_j, W = Σ w_j and θ = (W − t0)/2, so that N ∈ F ⟺ w(N) < θ
+⟺ w(N) + Σ_{j∉N} δ_j < 11 − |N| − t0. In particular members have size ≤ 5
+(size 6 would need a non-negative sum < 5 − t0 < 0).
 
-(a) *F has a 5-set N0.* Then w(N0) + Σ_{j∉N0} δ_j < s, so θ = (W − t0)/2 < s and every
-member is a subset of N0: |F| ≤ 32.
+Constants: 6 − t0 ≈ 0.13698, 7 − t0 ≈ 1.13698, t0 − 5 ≈ 0.86302, 18 − 3t0 ≈ 0.41094,
+19 − 3t0 ≈ 1.41094.
 
-(b) *Core lemma.* Let C be a 4-set, Δ = Σ_{j∉C} δ_j, and assume w(C) + Δ < 1.411. Then
-no member has two elements outside C (it would need 1.4315 < (w(C)+Δ)/2), and
-A ∪ {j} ∈ F ⟺ h(A) := w(A) − w(C∖A) < 2δ_j − Δ − 0.863. If some j has a complementary
-pair A, C∖A then 2δ_j − Δ > 0.863, so Δ > 0.863, w(C) < 0.548, and every other j' needs
-h(A) < −0.863 ≤ −w(C): impossible, total ≤ 16 + 16. Otherwise each j has ≤ 8 sets:
-total ≤ 16 + 7·8 = 72.
+(a) *F has a 5-set N0.* Then w(N0) + Σ_{j∉N0} δ_j < s, so θ < s, while every j ∉ N0 has
+w_j > 1 − s > θ. Every member is a subset of N0: |F| ≤ 32.
 
-(c) *F has a 4-set N0* (and no 5-set): w(N0) + Δ < 7 − t0 = 1.137, apply (b).
+(b) *Core lemma.* Let C be a 4-set, Δ = Σ_{j∉C} δ_j, and assume w(C) + Δ < 1.411.
+Here W = w(C) + 7 − Δ.
+- No member has two elements outside C: its weight is ≥ 2 − Δ, and 2 − Δ < θ means
+  w(C) + Δ > t0 − 3 ≈ 2.863.
+- For A ⊆ C and j ∉ C: A ∪ {j} ∈ F ⟺ h(A) := w(A) − w(C∖A) < 2δ_j − Δ − (t0 − 5).
+- Suppose some j has a complementary pair A, C∖A. Since h(A) + h(C∖A) = 0,
+  2δ_j − Δ > 0.863. As δ_j ≤ Δ this gives Δ > 0.863, hence w(C) < 0.548. For j' ≠ j,
+  δ_j' ≤ Δ − δ_j, so 2δ_j' − Δ − 0.863 < −1.726, while h(A) ≥ −w(C) > −0.548: j' has no
+  sets. Total ≤ 16 (subsets of C) + 16.
+- Otherwise each j has at most one set from each of the 8 complementary pairs:
+  total ≤ 16 + 7·8 = 72.
 
-(d) *All members have size ≤ 3, 3-sets have no common element.* 3-sets pairwise meet.
-- If all pairwise intersections have size 2, the 3-sets are the four 3-subsets of a
-  4-set: |F| ≤ 67 + 4.
-- Otherwise there are three 3-sets with empty common intersection. Adding their three
-  inequalities, with n_m = number of coordinates in exactly m of them:
-  3n_0 + n_1 ≥ 18, so (n_2,n_1,n_0) = (3,3,5) or (4,1,6).
-  - (3,3,5): the three core coordinates have total weight < 0.411 and all others have
-    total deficit < 0.411; θ < 1.274, so a member has ≤ 1 non-core element: ≤ 8·9 = 72.
-  - (4,1,6): the four core coordinates C satisfy w(C) + Δ < 1.411: apply (b).
+(c) *F has a 4-set N0:* w(N0) + Δ < 7 − t0 ≈ 1.137 < 1.411, apply (b) with C = N0.
+
+(d) *All members have size ≤ 3.* Then type II means: the 3-sets have no common element
+(in particular there are at least two). They pairwise meet, since unions have size ≤ 5.
+- *All pairwise intersections have size 2.* Take N1 = {a,b,c}, N2 = {a,b,d}. Some 3-set
+  N3 does not contain both a and b (else a is common); meeting N1 and N2 in two elements
+  forces N3 ∈ {acd, bcd}. Every 3-set containing {a,b} must then be abc or abd. So the
+  3-sets lie in the 4-set {a,b,c,d}: |F| ≤ (1 + 11 + 55) + 4 = 71.
+- *Otherwise* some N1 ∩ N2 = {x}, and some 3-set N3 avoids x, so N1 ∩ N2 ∩ N3 = ∅.
+  Let m_j ∈ {0,1,2} be the number of N_i containing j and n_m the number of coordinates
+  with m_j = m. Adding the three inequalities: Σ_j (3 − 2m_j) w_j > 3t0 ≈ 17.589, and the
+  left side is ≤ 3n_0 + n_1, so 3n_0 + n_1 ≥ 18. With n_1 + 2n_2 = 9, n_0 + n_1 + n_2 = 11
+  this is n_2 ≥ 3, and n_1 ≥ 0 gives n_2 ≤ 4: (n_2,n_1,n_0) = (3,3,5) or (4,1,6).
+  - (3,3,5): with K the three core coordinates (m = 2),
+    w(K) + Σ_{m=1} δ_j + 3 Σ_{m=0} δ_j < 18 − 3t0 ≈ 0.411. Then W ≤ 8 + w(K) gives
+    θ < 1.274, and two non-core elements weigh ≥ 2 − 0.411 > θ. Members are a subset of K
+    plus at most one of the 8 other coordinates: |F| ≤ 8·9 = 72.
+  - (4,1,6): with C the four core coordinates, w(C) + Σ_{m=1} δ_j + 3 Σ_{m=0} δ_j
+    < 19 − 3t0 ≈ 1.411, so w(C) + Δ < 1.411: apply (b).
+
+Cases (a), (c), (d) are exhaustive. The bound is attained by w = (0,0,0,1,…,1). All
+integer conclusions come from strict inequalities between non-integers, so ties play no
+role. This lemma was checked line by line by an independent reviewer (an AI agent that saw
+only this section), and stress-tested numerically by three separate programs.
 
 ## Cover search
 
