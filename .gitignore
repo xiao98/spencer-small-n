@@ -1,0 +1,11 @@
+*.exe
+*.npy
+upstream_10c.md
+PR_DRAFT.md
+c20_*.log
+c25_*.log
+code15_*.log
+code20_*.log
+pol20_*.log
+xcheck_cover_progress.txt
+referee_*

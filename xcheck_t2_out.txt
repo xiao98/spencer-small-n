@@ -1,0 +1,7 @@
+  """Independent stress test of Lemma T2 (written without reading the existing code).
+[grid] type II |F|=32 w=[0.0, 0.0, 0.0, 0.0, 0.0, 0.864, 1.0, 1.0, 1.0, 1.0, 1.0]
+[grid] type II |F|=72 w=[0.0, 0.0, 0.0, 0.864, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+grid multisets tried: 1352078 best 72
+structured done, best 72
+FINAL best type II |F| = 72 w = [0.0, 0.0, 0.0, 0.864, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+no violation of T2 found

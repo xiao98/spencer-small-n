@@ -1,0 +1,23 @@
+sets 5632 T2 72 depth-3 jobs 176
+10/176 jobs, nodes 64198, 15s
+20/176 jobs, nodes 80186, 19s
+30/176 jobs, nodes 171026, 44s
+40/176 jobs, nodes 268499, 89s
+50/176 jobs, nodes 348390, 110s
+60/176 jobs, nodes 399156, 132s
+70/176 jobs, nodes 528247, 143s
+80/176 jobs, nodes 575588, 153s
+90/176 jobs, nodes 803354, 164s
+100/176 jobs, nodes 859714, 172s
+110/176 jobs, nodes 1037084, 200s
+120/176 jobs, nodes 1208766, 254s
+130/176 jobs, nodes 1682391, 361s
+140/176 jobs, nodes 2020434, 415s
+150/176 jobs, nodes 2415930, 491s
+160/176 jobs, nodes 2890995, 616s
+170/176 jobs, nodes 3206288, 653s
+176/176 jobs, nodes 4091628, 776s
+nodes per depth: [1, 7, 176, 16396, 822328, 2811696, 441024, 0, 0, 0, 0, 0]
+max union (classes) per depth: [0, 0, 324, 424, 514, 604, 686, 0, 0, 0, 0, 0]
+COVERS FOUND: 0 []
+RESULT: NO COVER T2 = 72
